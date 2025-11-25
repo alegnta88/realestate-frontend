@@ -27,6 +27,8 @@ function Register() {
         password,
       });
 
+      console.log(res.data);
+
       navigate("/login");
     } catch (err) {
       setError(err.response.data.message);
